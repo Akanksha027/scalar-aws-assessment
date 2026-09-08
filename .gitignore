@@ -13,8 +13,6 @@ __pycache__/
 .mypy_cache/
 
 # Env & secrets
-.env
-.env.*
 !.env.example
 *.pem
 
@@ -26,7 +24,6 @@ backend/data/*.db-*
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/
 *.swp
 
 # Logs / caches
@@ -38,3 +35,5 @@ yarn-error.log*
 
 # Vercel
 .vercel/
+.vercel
+config.bat
